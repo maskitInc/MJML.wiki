@@ -1,5 +1,3 @@
-# Supported e-mail clients
-
 | Email client  | MJML responsive | @media queries  |
 | :------------ | :-------------: | :-------------: |
 | Gmail web/app   | ✅ | ❌ |
